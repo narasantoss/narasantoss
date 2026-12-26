@@ -15,6 +15,8 @@ Faço ADS no IFSP, em São Paulo. Comecei por dados, com Python, passei por C e 
 **v0.1 (2025)**
 - [Logística Alpha](https://github.com/narasantoss/logistica-alpha-automacao): cadastro de fretes em Python, feito durante o bootcamp de dados da Generation Brasil
 
+- [Rede do EspaçoHub](https://github.com/narasantoss/espacohub-rede): rede de um coworking no Packet Tracer, com 5 setores e Wi-Fi
+
 ## Bugs conhecidos
 
 - Digite uma letra no menu da locadora e ele nunca mais para
